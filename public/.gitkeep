@@ -1,0 +1,2 @@
+# This file ensures the public directory is tracked by git
+# Even when it's empty, this directory is important for Next.js deployment
