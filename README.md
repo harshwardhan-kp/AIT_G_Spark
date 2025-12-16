@@ -263,8 +263,7 @@ Built for Smart India Hackathon 2024 - Problem Statement: AI-Enabled Yield Gap A
 ## 📞 Support
 
 For questions or support:
-- Email: support@oilseedoptimizer.in
-- Toll-Free: 1800-XXX-XXXX
+- Email: harshw.kp@gmail.com
 
 ## 🙏 Acknowledgments
 
